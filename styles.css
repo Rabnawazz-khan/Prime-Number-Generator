@@ -1,0 +1,110 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#7dd3fc;
+  --muted:#9ca3af;
+  --glass: rgba(255,255,255,0.03);
+  --radius:12px;
+  --gap:12px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background: linear-gradient(180deg,#071028 0%, #0b1220 100%);
+  color:#e6eef8;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+}
+
+.container{
+  width:100%;
+  max-width:900px;
+  background:var(--card);
+  border-radius:16px;
+  padding:22px;
+  box-shadow: 0 6px 30px rgba(2,6,23,0.6);
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+h1{margin:0 0 14px 0;font-size:1.45rem}
+.controls{
+  display:flex;
+  gap:var(--gap);
+  align-items:center;
+  flex-wrap:wrap;
+  margin-bottom:10px;
+}
+
+.controls label{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  font-size:0.95rem;
+  color:var(--muted);
+}
+
+#numberInput{
+  width:120px;
+  padding:8px 10px;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.04);
+  background:var(--glass);
+  color:inherit;
+  font-size:1rem;
+}
+
+.modes{display:flex; gap:12px; align-items:center;}
+.modes label{font-size:0.95rem; color:var(--muted)}
+
+.actions{display:flex; gap:8px}
+button{
+  background:linear-gradient(90deg,var(--accent), #60a5fa);
+  border:none;
+  padding:8px 12px;
+  border-radius:10px;
+  font-weight:600;
+  cursor:pointer;
+  color:#052028;
+  box-shadow: 0 6px 18px rgba(125,211,252,0.12);
+}
+button.secondary{
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.05);
+  color:var(--muted);
+  box-shadow:none;
+}
+
+.meta{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  margin:12px 0;
+  color:var(--muted);
+  font-size:0.9rem;
+}
+.results-wrapper{
+  margin-top:8px;
+}
+.results-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.results{
+  background: rgba(0,0,0,0.4);
+  padding:12px;
+  border-radius:12px;
+  height:320px;
+  overflow:auto;
+  white-space:pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace;
+  margin-top:10px;
+  border:1px solid rgba(255,255,255,0.02);
+}
+.result-actions button{padding:6px 10px; font-size:0.9rem}
+footer{margin-top:12px; color:var(--muted); font-size:0.85rem}

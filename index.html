@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Prime Number Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Prime Number Generator</h1>
+
+    <div class="controls">
+      <label>
+        Enter number:
+        <input id="numberInput" type="number" min="1" value="100" />
+      </label>
+
+      <div class="modes">
+        <label><input name="mode" type="radio" value="upto" checked /> Primes ≤ N (up to)</label>
+        <label><input name="mode" type="radio" value="first" /> First N primes</label>
+      </div>
+
+      <div class="actions">
+        <button id="generateBtn">Generate</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+    </div>
+
+    <div class="meta">
+      <span id="status">Ready</span>
+      <span id="time"></span>
+      <span id="count"></span>
+    </div>
+
+    <div class="results-wrapper">
+      <div class="results-header">
+        <h2>Results</h2>
+        <div class="result-actions">
+          <button id="copyBtn">Copy</button>
+          <button id="downloadBtn">Download .txt</button>
+        </div>
+      </div>
+
+      <pre id="results" class="results" aria-live="polite"></pre>
+    </div>
+
+    <footer>
+      <small>Prime generator — Sieve (up to N) &amp; optimized trial division (first N primes).</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
